@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Center the content */
+#room, #text, #container, #image {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Image styling */
+#image {
+    width: 500px;
+    max-width: 90%;
+    display: block;
+    margin: 20px auto;
+}
+
+/* Text styling for readability */
+#text {
+    max-width: 600px;
+    line-height: 1.6;
+    font-size: 18px;
+    margin: 20px auto;
+}
+
+/* Room title */
+#room {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
